@@ -1,4 +1,3 @@
-[index (3).html](https://github.com/user-attachments/files/36743828/index.3.html)
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Can a light help someone start a conversation? | Farhan Islam</title>
 <meta name="description" content="A student engineering study of an LED lanyard that signals “I’m open to talk” to help older adults with social anxiety start conversations.">
